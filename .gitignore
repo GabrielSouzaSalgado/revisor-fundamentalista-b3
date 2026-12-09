@@ -1,0 +1,4 @@
+# Chaves de API: NUNCA versionar
+chaves-teste.txt
+*.key
+.env
